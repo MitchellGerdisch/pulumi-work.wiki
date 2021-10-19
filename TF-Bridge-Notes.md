@@ -9,6 +9,18 @@ https://github.com/pulumi/pulumi-tf-provider-boilerplate
 
 Ignore: https://github.com/pulumi/pulumi-terraform-bridge
 
+# NEW STEPS
+* just use the button from the boilerplate
+* clone the new repo
+* run make prepare - this should do the substitution work
+  * All the replacement  is in the provider/cmd folder and go.mod and resources.go file
+* go mod tidy
+* Module mappings to find modules that are not in the "normal" place
+* make tfgen
+* Github org setting
+
+
+
 # Check If TF Provider is Bridgeable
 For a TF provider to be bridgeable, it needs to use the TF SDK.  
 To check if it does:
